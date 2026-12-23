@@ -8,7 +8,7 @@
 }
 
 @media (prefers-color-scheme: light) {
-  :root {
+  :root:not(.theme-dark) {
     --background-image: url(/images/cover-image-light.png);
     --accent-color: #ff8dcb;
     --font-color: #353430;
@@ -23,11 +23,17 @@
 }
 
 @media (prefers-color-scheme: light) {
-  :root .decorative-rec {
+  :root:not(.theme-dark) .decorative-rec {
     display: none;
   }
 }
 
 :root.theme-light .block_title {
   color: var(--title-color);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not(.theme-dark) .block_title {
+    color: var(--title-color);
+  }
 }
