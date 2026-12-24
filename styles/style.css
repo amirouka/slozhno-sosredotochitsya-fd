@@ -54,8 +54,9 @@
   color: var(--accent-color);
   font-size: 18px;
   font-weight: 400;
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-style: normal;
+  text-transform: uppercase;
 }
 
 .decorative-rec::after {
@@ -87,7 +88,7 @@
 
 .header__theme-menu-button {
   font-size: 18px;
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-weight: 400;
   font-style: normal;
   color: var(--decorative-color);
@@ -115,7 +116,7 @@
 }
 
 .header_title {
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   color: var(--main-title-color);
   font-weight: 700;
   line-height: 83%;
@@ -127,7 +128,7 @@
 }
 
 .header_text {
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-weight: 700;
   font-size: 18px;
   margin-top: 55px;
@@ -149,7 +150,7 @@
 
 .block_title {
   color: var(--accent-color);
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-weight: 700;
   font-size: 18px;
   line-height: 23.4px;
@@ -159,7 +160,7 @@
 
 .block_subtitle {
   color: var(--title-color);
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-weight: 700;
   font-size: 18px;
   line-height: 23.4px;
@@ -167,7 +168,7 @@
 }
 
 .block_text {
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-weight: 400;
   font-size: 18px;
   line-height: 23.4px;
@@ -196,7 +197,7 @@
 
 .block_subtitle_normal {
   color: var(--title-color);
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   font-weight: 400;
   font-size: 18px;
   line-height: 23.4px;
@@ -234,7 +235,7 @@
 }
 
 .footer_title {
-  font-family: "IBM Plex mono";
+  font-family: "IBM Plex mono", monospace;
   color: var(--main-title-color);
   font-weight: 700;
   line-height: 83%;
